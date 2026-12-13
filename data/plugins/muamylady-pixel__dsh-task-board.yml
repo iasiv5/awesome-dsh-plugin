@@ -1,0 +1,6 @@
+url: https://github.com/muamylady-pixel/dsh-task-board
+name: muamylady-pixel/dsh-task-board
+category: workflow
+description:
+  en: 'Kanban task board for DSH Web GUI: five-column cards run in real sessions, with cron rules and idle-sleep protection; desktop-ready fork with no telemetry.'
+  zh: 'DSH 任务看板：待规划 / 待办 / 在跑 / 已完成 / 失败五列卡片交给真会话执行，支持定时规则与闲时休眠保护；桌面端样式修复、无遥测。'
